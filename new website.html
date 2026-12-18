@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zari Couture | Luxury Pakistani Eastern Wear & Bridals</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #B8860B;
+    --gold-dark: #8A6508;
+    --gold-light: #F9F4E8;
+    --gold-accent: #D4AF37;
+    --maroon: #6B1D2F;
+    --emerald: #1B4D3E;
+    --cream: #FAF8F5;
+    --white: #FFFFFF;
+    --dark: #1E1B18;
+    --muted: #706B65;
+    --border: #E8DFCE;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.6;
+  }
+  h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+  .brand-font { font-family: 'Cinzel', serif; letter-spacing: 2px; }
+
+  /* TOP ANNOUNCEMENT BAR */
+  .top-bar {
+    background: var(--maroon);
+    color: #F8E7D8;
+    font-size: 0.8rem;
+    padding: 8px 15px;
+    text-align: center;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 6%;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  }
+  .logo-wrap { text-align: left; }
+  .logo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.65rem;
+    color: var(--dark);
+    font-weight: 700;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .logo span { color: var(--gold); }
+  .logo-sub {
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    display: block;
+    margin-top: -3px;
+  }
+  nav ul { display: flex; list-style: none; gap: 28px; }
+  nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+  }
+  nav a:hover { color: var(--gold); }
+  .nav-actions { display: flex; align-items: center; gap: 15px; }
+  .cart-btn {
+    background: var(--dark);
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .cart-btn:hover { background: var(--gold-dark); }
+  .cart-badge {
+    background: var(--gold-accent);
+    color: #000;
+    padding: 2px 7px;
+    border-radius: 50%;
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  /* HERO BANNER */
+  .hero {
+    position: relative;
+    min-height: 86vh;
+    background: linear-gradient(to right, rgba(17,15,13,0.82), rgba(17,15,13,0.3)),
+      url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=1600&auto=format&fit=crop') center 25%/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding: 40px 8%;
+    color: #fff;
+  }
+  .hero-content { max-width: 650px; }
+  .hero-tag {
+    color: var(--gold-accent);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    display: inline-block;
+  }
+  .hero h1 {
+    font-size: 3.6rem;
+    line-height: 1.15;
+    margin-bottom: 18px;
+    font-weight: 400;
+  }
+  .hero h1 em { font-style: italic; color: #FAF0D7; }
+  .hero p {
+    font-size: 1.05rem;
+    color: #ECE5D8;
+    margin-bottom: 32px;
+    line-height: 1.7;
+    font-weight: 300;
+  }
+  .btn-gold {
+    background: var(--gold-accent);
+    color: #111;
+    padding: 14px 34px;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    display: inline-block;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+  }
+  .btn-gold:hover {
+    background: #fff;
+    color: var(--dark);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  }
+  .btn-outline {
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.6);
+    padding: 14px 30px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin-left: 12px;
+    transition: 0.3s;
+    display: inline-block;
+  }
+  .btn-outline:hover { background: rgba(255,255,255,0.15); border-color:#fff; }
+
+  /* USP SECTION */
+  .usp-bar {
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 24px 6%;
+    text-align: center;
+    gap: 20px;
+  }
+  .usp-item h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 4px; }
+  .usp-item p { font-size: 0.8rem; color: var(--muted); }
+
+  /* SECTION HEADERS */
+  section { padding: 90px 6%; }
+  .sec-header { text-align: center; margin-bottom: 50px; }
+  .sec-header .sub {
+    color: var(--gold-dark);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+  }
+  .sec-header h2 { font-size: 2.6rem; color: var(--dark); margin: 8px 0; font-weight: 400; }
+  .sec-line {
+    width: 60px;
+    height: 2px;
+    background: var(--gold-accent);
+    margin: 15px auto 0;
+    position: relative;
+  }
+  .sec-line::after {
+    content: "❖";
+    position: absolute;
+    top: -9px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--cream);
+    padding: 0 8px;
+    color: var(--gold);
+    font-size: 0.75rem;
+  }
+
+  /* FILTERS */
+  .filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 45px;
+    flex-wrap: wrap;
+  }
+  .filters button {
+    background: #fff;
+    border: 1px solid var(--border);
+    color: var(--dark);
+    padding: 9px 24px;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: inherit;
+  }
+  .filters button.active, .filters button:hover {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: #fff;
+  }
+
+  /* PRODUCT GRID */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
+    gap: 35px 25px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid var(--border);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+  }
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(27, 23, 18, 0.08);
+  }
+  .badge-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--maroon);
+    color: #fff;
+    padding: 4px 10px;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 600;
+    z-index: 2;
+  }
+  .badge-tag.gold { background: var(--gold-dark); }
+  .badge-tag.emerald { background: var(--emerald); }
+
+  .img-wrap {
+    position: relative;
+    height: 420px;
+    overflow: hidden;
+    background: #F0EBE1;
+  }
+  .img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+  .card:hover .img-wrap img { transform: scale(1.05); }
+
+  .card-body {
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+  }
+  .cat-title {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--gold-dark);
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .suit-title {
+    font-size: 1.15rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 6px;
+    color: var(--dark);
+    font-weight: 600;
+  }
+  .suit-desc {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 14px;
+    line-height: 1.45;
+  }
+  .suit-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--maroon);
+    margin-bottom: 15px;
+  }
+
+  /* STITCHING & SIZE PICKER */
+  .stitch-box {
+    margin-bottom: 16px;
+    text-align: left;
+    background: var(--gold-light);
+    padding: 10px 12px;
+    border-radius: 4px;
+    font-size: 0.78rem;
+  }
+  .stitch-box label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+    color: var(--dark);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .stitch-selects {
+    display: flex;
+    gap: 8px;
+  }
+  .stitch-selects select {
+    width: 100%;
+    padding: 7px 8px;
+    border: 1px solid #DFD5BE;
+    background: #fff;
+    font-size: 0.78rem;
+    border-radius: 2px;
+    font-family: inherit;
+  }
+
+  .btn-cart {
+    background: var(--dark);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    font-size: 0.82rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    width: 100%;
+    margin-top: auto;
+  }
+  .btn-cart:hover { background: var(--gold-dark); }
+
+  /* FABRIC DETAIL BANNER */
+  .heritage-banner {
+    background: linear-gradient(rgba(27,23,18,0.9), rgba(27,23,18,0.9)),
+      url('https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=1600&auto=format&fit=crop') center/cover fixed;
+    color: #fff;
+    text-align: center;
+    padding: 90px 8%;
+  }
+  .heritage-banner h3 {
+    font-size: 2.5rem;
+    font-weight: 400;
+    margin-bottom: 16px;
+    color: #F8E7D8;
+  }
+  .heritage-banner p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    font-size: 0.95rem;
+    color: #D3C9BD;
+    line-height: 1.8;
+  }
+
+  /* CHECKOUT & CART SECTION */
+  #checkout { background: #fff; border-top: 1px solid var(--border); }
+  .checkout-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .panel {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    padding: 35px;
+    border-radius: 4px;
+  }
+  .panel h3 {
+    font-size: 1.4rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 14px;
+    margin-bottom: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .panel h3 span { font-size: 0.85rem; color: var(--gold-dark); font-family: 'Plus Jakarta Sans'; }
+
+  .cart-item {
+    display: grid;
+    grid-template-columns: 70px 1fr auto;
+    gap: 15px;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--border);
+  }
+  .cart-thumb {
+    width: 70px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 2px;
+    border: 1px solid var(--border);
+  }
+  .item-title { font-weight: 600; font-size: 0.95rem; }
+  .item-meta { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
+  .item-price { color: var(--maroon); font-weight: 600; font-size: 0.88rem; margin-top: 4px; }
+  
+  .qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 6px;
+  }
+  .qty-controls button {
+    background: #fff;
+    border: 1px solid #D5CBBB;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+  }
+  .del-btn {
+    color: #A02D2D;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    padding: 5px;
+  }
+
+  .order-summary { margin-top: 25px; padding-top: 15px; border-top: 2px solid var(--border); }
+  .calc-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+  }
+  .grand-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--dark);
+    font-family: 'Playfair Display', serif;
+  }
+  .grand-row span:last-child { color: var(--maroon); }
+
+  /* FORM STYLING */
+  form input, form textarea, form select {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    background: #fff;
+    font-size: 0.88rem;
+    font-family: inherit;
+  }
+  form input:focus, form textarea:focus, form select:focus {
+    outline: none;
+    border-color: var(--gold-dark);
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+  .pay-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .pay-card {
+    border: 1.5px solid var(--border);
+    background: #fff;
+    padding: 11px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: 0.2s;
+  }
+  .pay-card input { width: auto; margin: 0; }
+  .pay-card.active {
+    border-color: var(--gold);
+    background: var(--gold-light);
+  }
+  .pay-instructions {
+    background: #fff;
+    border-left: 4px solid var(--gold);
+    padding: 14px 16px;
+    font-size: 0.84rem;
+    margin-bottom: 18px;
+    line-height: 1.5;
+    display: none;
+  }
+
+  .btn-submit {
+    background: #25D366;
+    color: #fff;
+    padding: 16px;
+    border: none;
+    width: 100%;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+  }
+  .btn-submit:hover { background: #1EBE5D; }
+
+  /* CONTACT SECTION */
+  .contact-section { background: var(--cream); }
+  .contact-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .studio-details {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  .studio-item {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+  }
+  .studio-item .icon-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--gold-light);
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-dark);
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+  .studio-item strong { display: block; font-size: 0.95rem; margin-bottom: 2px; }
+  .studio-item p { font-size: 0.85rem; color: var(--muted); }
+
+  /* FOOTER */
+  footer {
+    background: #151311;
+    color: #B5ABA0;
+    padding: 60px 6% 30px;
+    font-size: 0.85rem;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #2B2621;
+  }
+  .footer-brand h4 {
+    font-family: 'Cinzel', serif;
+    color: #F8E7D8;
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+  .footer-links h5 {
+    color: #fff;
+    font-size: 0.9rem;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .footer-links ul { list-style: none; }
+  .footer-links li { margin-bottom: 9px; }
+  .footer-links a { color: inherit; text-decoration: none; transition: 0.3s; }
+  .footer-links a:hover { color: var(--gold-accent); }
+  .copy { text-align: center; margin-top: 30px; font-size: 0.78rem; color: #7B736B; }
+
+  /* WHATSAPP FLOATING BUTTON */
+  .whatsapp-pulse {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 62px;
+    height: 62px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 32px;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+    z-index: 999;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .whatsapp-pulse:hover { transform: scale(1.08); }
+
+  /* TOAST */
+  .toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--dark);
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 2px;
+    border-left: 4px solid var(--gold-accent);
+    font-size: 0.88rem;
+    letter-spacing: 0.5px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    opacity: 0;
+    z-index: 1000;
+    pointer-events: none;
+  }
+  .toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+
+  /* RESPONSIVE */
+  @media(max-width: 992px){
+    .usp-bar { grid-template-columns: repeat(2, 1fr); }
+    .checkout-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media(max-width: 768px){
+    nav ul { display: none; }
+    .hero { min-height: 70vh; padding: 60px 6%; }
+    .hero h1 { font-size: 2.4rem; }
+    .contact-box { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .usp-bar { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .pay-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP ANNOUNCEMENT -->
+<div class="top-bar">
+  🌙 Eid & Festive Luxury Couture '26 is Live | Free Express Shipping Across Pakistan Over Rs. 5,000
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo-wrap">
+    <a href="#home" class="logo">
+      <span>✦</span> ZARI COUTURE
+    </a>
+    <span class="logo-sub">Lahore • Karachi • Islamabad</span>
+  </div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#products">Collections</a></li>
+    <li><a href="#heritage">Craftsmanship</a></li>
+    <li><a href="#checkout">Checkout</a></li>
+    <li><a href="#contact">Contact Atelier</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="cart-btn" onclick="location.href='#checkout'">
+      🛍 Cart <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO BANNER -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-tag">Festive Atelier 2026</span>
+    <h1>Timeless <em>Pakistani</em> Grace & Heritage</h1>
+    <p>Adorn yourself in quintessential subcontinental silhouettes. From hand-embroidered Chikankari Lawns and pure Raw Silk Pishwas to grand Zardozi & Dabka Bridal heirlooms.</p>
+    <a href="#products" class="btn-gold">Explore Collections</a>
+    <a href="#checkout" class="btn-outline">Order on WhatsApp</a>
+  </div>
+</section>
+
+<!-- USP STRIP -->
+<div class="usp-bar">
+  <div class="usp-item">
+    <h4>🇵🇰 100% Authentic Fabrics</h4>
+    <p>Pure Bember Chiffon, Lawn & Raw Silk</p>
+  </div>
+  <div class="usp-item">
+    <h4>🪡 Custom Master Tailoring</h4>
+    <p>Unstitched or Ready-to-Wear Pret</p>
+  </div>
+  <div class="usp-item">
+    <h4>📦 Nationwide COD Available</h4>
+    <p>TCS & Trax 3–5 Days Doorstep Delivery</p>
+  </div>
+  <div class="usp-item">
+    <h4>🌍 Worldwide Shipping</h4>
+    <p>UK, USA, UAE & Canada Express DHL</p>
+  </div>
+</div>
+
+<!-- PRODUCT CATALOG -->
+<section id="products">
+  <div class="sec-header">
+    <span class="sub">The Festive Edit</span>
+    <h2>Curated Pakistani Ensembles</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <!-- FILTERS -->
+  <div class="filters">
+    <button class="active" onclick="filterCat('all', this)">All Ensembles</button>
+    <button onclick="filterCat('Unstitched 3-Piece', this)">Unstitched Lawn</button>
+    <button onclick="filterCat('Luxury Pret', this)">Luxury Pret</button>
+    <button onclick="filterCat('Festive Formals', this)">Festive Formals</button>
+    <button onclick="filterCat('Royal Bridal', this)">Royal Bridals</button>
+    <button onclick="filterCat('Velvet Shawls', this)">Velvet Shawls</button>
+  </div>
+
+  <!-- GRID CONTAINER -->
+  <div class="grid" id="productGrid"></div>
+</section>
+
+<!-- HERITAGE & CRAFTSMANSHIP -->
+<div class="heritage-banner" id="heritage">
+  <span style="color:var(--gold-accent); letter-spacing:3px; text-transform:uppercase; font-size:0.8rem; font-weight:600;">The Art of Eastern Couture</span>
+  <h3>Handcrafted with Tilla, Resham & Zardozi</h3>
+  <p>Every Zari Couture ensemble pays homage to centuries-old Mughal artisan traditions. Hand-picked pure fabrics, detailed gota-kinari finishes, handcrafted tassels (latkans), and delicate cutwork created by master karigars in the heart of Lahore.</p>
+  <a href="#products" class="btn-gold">Shop The Look</a>
+</div>
+
+<!-- CHECKOUT / CART -->
+<section id="checkout">
+  <div class="sec-header">
+    <span class="sub">Hassle-Free Ordering</span>
+    <h2>Bag & WhatsApp Checkout</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <div class="checkout-grid">
+    <!-- CART PANEL -->
+    <div class="panel">
+      <h3>Your Bridal & Pret Bag <span id="cartCountLabel">0 Items</span></h3>
+      <div id="cartList"></div>
+
+      <div class="order-summary">
+        <div class="calc-row">
+          <span>Subtotal</span>
+          <span id="subtotalVal">Rs 0</span>
+        </div>
+        <div class="calc-row">
+          <span>Delivery Charges (Pakistan)</span>
+          <span id="deliveryVal">Rs 0</span>
+        </div>
+        <div class="calc-row" style="font-size:0.8rem; color:#786E63;">
+          <span>Free delivery threshold</span>
+          <span>Orders over Rs 5,000</span>
+        </div>
+        <div class="grand-row">
+          <span>Grand Total</span>
+          <span id="grandTotalVal">Rs 0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SHIPPING & PAYMENT FORM -->
+    <div class="panel">
+      <h3>Delivery Details & Payment</h3>
+      <form id="orderForm" onsubmit="handlePlaceOrder(event)">
+        <div class="form-row">
+          <input type="text" id="custName" placeholder="Full Name *" required>
+          <input type="tel" id="custPhone" placeholder="Mobile / WhatsApp (03XXXXXXXXX) *" pattern="03[0-9]{9}" required>
+        </div>
+        
+        <div class="form-row">
+          <select id="custCity" required>
+            <option value="" disabled selected>Select Destination City *</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Karachi">Karachi</option>
+            <option value="Islamabad">Islamabad</option>
+            <option value="Rawalpindi">Rawalpindi</option>
+            <option value="Faisalabad">Faisalabad</option>
+            <option value="Multan">Multan</option>
+            <option value="Peshawar">Peshawar</option>
+            <option value="Sialkot">Sialkot</option>
+            <option value="Gujranwala">Gujranwala</option>
+            <option value="Quetta">Quetta</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Bahawalpur">Bahawalpur</option>
+            <option value="Other City">Other City (TCS Serviceable)</option>
+          </select>
+          <input type="text" id="custPostal" placeholder="Nearest Landmark / Area">
+        </div>
+
+        <textarea id="custAddress" rows="2" placeholder="Complete Street Address (House/Apartment #, Street, Mohalla/Sector) *" required></textarea>
+
+        <p style="font-size:0.85rem; font-weight:600; margin-bottom:10px; text-transform:uppercase; letter-spacing:0.5px;">
+          Choose Payment Mode (Pakistan)
+        </p>
+
+        <div class="pay-grid">
+          <label class="pay-card active">
+            <input type="radio" name="paymentMethod" value="Cash on Delivery (COD)" checked>
+            <span>💵 Cash on Delivery</span>
+          </label>
+          <label class="pay-card">
+            <input type="radio" name="paymentMethod" value="JazzCash">
+            <span>📱 JazzCash</span>
+          </label>
+          <label class="pay-card">
+            <input type="radio" name="paymentMethod" value="Easypaisa">
+            <span>📲 Easypaisa</span>
+          </label>
+          <label class="pay-card">
+            <input type="radio" name="paymentMethod" value="Bank Alfalah / Meezan">
+            <span>🏦 Bank Transfer</span>
+          </label>
+          <label class="pay-card">
+            <input type="radio" name="paymentMethod" value="SadaPay">
+            <span>💳 SadaPay</span>
+          </label>
+          <label class="pay-card">
+            <input type="radio" name="paymentMethod" value="NayaPay">
+            <span>💳 NayaPay</span>
+          </label>
+        </div>
+
+        <div class="pay-instructions" id="paymentInstructions">
+          Pay in cash at your doorstep upon verification via Trax / TCS courier.
+        </div>
+
+        <input type="text" id="transactionId" placeholder="Enter Transaction Ref / ID (for Online Transfer)" style="display:none">
+
+        <button type="submit" class="btn-submit">
+          <span>Complete Order on Official WhatsApp</span> 💬
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+  <div class="sec-header">
+    <span class="sub">Atelier Concierge</span>
+    <h2>Visit Our Studio or Inquire</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <div class="contact-box">
+    <div class="studio-details">
+      <div class="studio-item">
+        <div class="icon-circle">📍</div>
+        <div>
+          <strong>Couture Studio Lahore</strong>
+          <p>M.M. Alam Road, Gulberg III, Lahore, Punjab, Pakistan</p>
+        </div>
+      </div>
+      <div class="studio-item">
+        <div class="icon-circle">📞</div>
+        <div>
+          <strong>Client Assistance & Custom Bridals</strong>
+          <p>WhatsApp / Call: <a href="tel:03008263626" style="color:var(--dark); font-weight:600;">+92 300 8263626</a></p>
+        </div>
+      </div>
+      <div class="studio-item">
+        <div class="icon-circle">✉</div>
+        <div>
+          <strong>Bridal Consultations</strong>
+          <p>bridal@zaricouture.pk | Mon - Sat (11:00 AM - 9:00 PM PKT)</p>
+        </div>
+      </div>
+      <div class="studio-item">
+        <div class="icon-circle">🚚</div>
+        <div>
+          <strong>Delivery Partners</strong>
+          <p>TCS Express, Leopards, Call Courier & DHL Worldwide</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- INQUIRY FORM -->
+    <div class="panel" style="padding:28px;">
+      <h3 style="font-size:1.15rem; margin-bottom:18px;">Book a Bridal Appointment</h3>
+      <form onsubmit="handleInquiry(event)">
+        <input type="text" id="inqName" placeholder="Your Name" required>
+        <input type="tel" id="inqPhone" placeholder="WhatsApp Number" required>
+        <textarea id="inqMsg" rows="3" placeholder="Tell us about your event, wedding date, or dress customization requirements..." required></textarea>
+        <button type="submit" class="btn-cart" style="background:var(--maroon);">Send Consultation Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h4>✦ ZARI COUTURE</h4>
+      <p>Pakistan's premier luxury atelier specializing in artisanal eastern pret, festive formals, and bespoke heritage bridal trousseaus.</p>
+    </div>
+    <div class="footer-links">
+      <h5>Collections</h5>
+      <ul>
+        <li><a href="#products">Chikankari Lawn</a></li>
+        <li><a href="#products">Festive Organza</a></li>
+        <li><a href="#products">Pishwas & Angrakha</a></li>
+        <li><a href="#products">Velvet Shawls</a></li>
+        <li><a href="#products">Barat & Walima Bridals</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Client Care</h5>
+      <ul>
+        <li><a href="#checkout">Track Your Order</a></li>
+        <li><a href="#contact">Size Guide</a></li>
+        <li><a href="#contact">Stitching Specifications</a></li>
+        <li><a href="#contact">International Shipping</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Secure Payments</h5>
+      <p style="color:#8D847B; font-size:0.8rem; line-height:1.7;">
+        Cash on Delivery nationwide. Online bank transfers via Meezan Bank, JazzCash, Easypaisa, SadaPay & NayaPay.
+      </p>
+    </div>
+  </div>
+  <div class="copy">
+    © 2026 Zari Couture Private Limited. Handcrafted in Pakistan. All Rights Reserved.
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp-pulse" href="https://wa.me/923008263626" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Ensemble added to your cart</div>
+
+<script>
+  const WHATSAPP_NUM = "923008263626";
+
+  // AUTHENTIC PAKISTANI CLOTHING CATALOG
+  const products = [
+    {
+      id: 1,
+      name: "Gul-e-Noor Chikankari",
+      cat: "Unstitched 3-Piece",
+      tag: "Best Seller",
+      tagClass: "gold",
+      fabric: "Pure Lawn with Embroidered Chiffon Dupatta",
+      price: 6850,
+      img: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=700&auto=format&fit=crop",
+      desc: "Heavily schiffli embroidered front with laser cutwork hem & pure silk digital dupatta."
+    },
+    {
+      id: 2,
+      name: "Shehnai Velvet Shawl Suit",
+      cat: "Velvet Shawls",
+      tag: "Winter Festive",
+      tagClass: "emerald",
+      fabric: "Micro Velvet 9000 & Jamawar Trouser",
+      price: 18500,
+      img: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=700&auto=format&fit=crop",
+      desc: "Royal bottle green micro velvet with antique gold tilla marori work on borders."
+    },
+    {
+      id: 3,
+      name: "Mehrunisa Anarkali Pishwas",
+      cat: "Festive Formals",
+      tag: "Handcrafted",
+      tagClass: "",
+      fabric: "Korean Raw Silk & Foil Organza",
+      price: 24500,
+      img: "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=700&auto=format&fit=crop",
+      desc: "24-kalidaar flare with handcrafted adda work, dabka, naqshi, and mirror embroidery."
+    },
+    {
+      id: 4,
+      name: "Noor-ul-Ain Bridal Lehenga",
+      cat: "Royal Bridal",
+      tag: "Couture Bridal",
+      tagClass: "",
+      fabric: "Tissue Net & Pure Organza",
+      price: 95000,
+      img: "https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=700&auto=format&fit=crop",
+      desc: "Crimson red regal lehnga choli loaded with zardozi, kora, sequins, and gota patti."
+    },
+    {
+      id: 5,
+      name: "Bahaar Printed 3-Piece Lawn",
+      cat: "Unstitched 3-Piece",
+      tag: "Summer '26",
+      tagClass: "gold",
+      fabric: "Premium Combed Lawn & Voile Dupatta",
+      price: 4950,
+      img: "https://images.unsplash.com/photo-1609357605129-26f69add5d6e?w=700&auto=format&fit=crop",
+      desc: "Floral Mughal miniature prints paired with dyed cambric trouser and organza motif patches."
+    },
+    {
+      id: 6,
+      name: "Aafreen Mirror-Work Angrakha",
+      cat: "Luxury Pret",
+      tag: "Ready To Wear",
+      tagClass: "emerald",
+      fabric: "Chanderi Cotton Silk with Banarsi Border",
+      price: 13800,
+      img: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700&auto=format&fit=crop",
+      desc: "Traditional crossover silhouette with mirror tassel dori and crushed tissue sharara."
+    },
+    {
+      id: 7,
+      name: "Zebunnisa Pure Velvet Kurti",
+      cat: "Velvet Shawls",
+      tag: "Festive Edit",
+      tagClass: "",
+      fabric: "Embossed Velvet & Raw Silk",
+      price: 12200,
+      img: "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=700&auto=format&fit=crop",
+      desc: "Deep maroon embroidered neckline with antique metallic zari and pearl hangings."
+    },
+    {
+      id: 8,
+      name: "Chandni Ivory Walima Maxi",
+      cat: "Royal Bridal",
+      tag: "Bridal Heirloom",
+      tagClass: "",
+      fabric: "Pure Tulle Net with Satin Silk Underlayer",
+      price: 82000,
+      img: "https://images.unsplash.com/photo-1585241645927-c7a8e5840c42?w=700&auto=format&fit=crop",
+      desc: "Subtle silver tilla, swarovski crystals, iridescent sequins, and feather cutwork border."
+    }
+  ];
+
+  const payData = {
+    "Cash on Delivery (COD)": "Pay in cash at your doorstep via Trax / TCS courier when your package arrives.",
+    "JazzCash": "Please transfer the payable amount to JazzCash Account: <b>0300-8263626</b> (Title: <i>Zari Couture</i>). Mention Transaction ID below.",
+    "Easypaisa": "Please transfer the amount to Easypaisa Account: <b>0300-8263626</b> (Title: <i>Zari Couture</i>). Mention Transaction ID below.",
+    "Bank Alfalah / Meezan": "<b>Bank:</b> Meezan Bank Gulberg Lahore<br><b>Account Title:</b> Zari Couture Studio<br><b>IBAN:</b> PK42MEZN0001090102938102",
+    "SadaPay": "Send via SadaPay IBAN or Phone: <b>0300-8263626</b>. Attach reference below.",
+    "NayaPay": "Send via NayaPay to: <b>0300-8263626</b>. Attach reference below."
+  };
+
+  let cart = JSON.parse(localStorage.getItem("zariPkCart")) || [];
+  const fmt = n => "Rs " + Number(n).toLocaleString("en-PK");
+
+  // RENDER PRODUCTS
+  function renderProducts(list) {
+    const grid = document.getElementById("productGrid");
+    grid.innerHTML = list.map(item => `
+      <div class="card">
+        ${item.tag ? `<span class="badge-tag ${item.tagClass}">${item.tag}</span>` : ''}
+        <div class="img-wrap">
+          <img src="${item.img}" alt="${item.name}" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="cat-title">${item.cat}</span>
+          <h3 class="suit-title">${item.name}</h3>
+          <p class="suit-desc">${item.fabric}. ${item.desc}</p>
+          <div class="suit-price">${fmt(item.price)}</div>
+
+          <div class="stitch-box">
+            <label>Tailoring Specification:</label>
+            <div class="stitch-selects">
+              <select id="stitch-${item.id}">
+                <option value="Unstitched (3-Piece)">Unstitched (3-Pc Fabric)</option>
+                <option value="Stitched - Ready-to-Wear">Stitched (Master Tailored +Rs 3,000)</option>
+              </select>
+              <select id="size-${item.id}">
+                <option value="Standard / Free Size">Size: Std</option>
+                <option value="Small (Chest 36)">Small (Chest 36)</option>
+                <option value="Medium (Chest 40)">Medium (Chest 40)</option>
+                <option value="Large (Chest 44)">Large (Chest 44)</option>
+                <option value="X-Large (Chest 48)">XL (Chest 48)</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn-cart" onclick="addToCart(${item.id})">
+            Add To Bag 🛍
+          </button>
+        </div>
+      </div>
+    `).join("");
+  }
+
+  // FILTER TABS
+  function filterCat(cat, btn) {
+    document.querySelectorAll(".filters button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    if(cat === "all") {
+      renderProducts(products);
+    } else {
+      renderProducts(products.filter(p => p.cat === cat));
+    }
+  }
+
+  // ADD TO CART WITH SIZE & STITCHING
+  function addToCart(id) {
+    const p = products.find(prod => prod.id === id);
+    const stitchType = document.getElementById(`stitch-${id}`).value;
+    const sizeType = document.getElementById(`size-${id}`).value;
+    
+    // Additional stitching charge if stitched is selected
+    const stitchingFee = stitchType.includes("Stitched") ? 3000 : 0;
+    const effectivePrice = p.price + stitchingFee;
+
+    const cartKey = `${id}-${stitchType}-${sizeType}`;
+    const existing = cart.find(item => item.cartKey === cartKey);
+
+    if (existing) {
+      existing.qty++;
+    } else {
+      cart.push({
+        ...p,
+        cartKey: cartKey,
+        price: effectivePrice,
+        stitching: stitchType,
+        size: sizeType,
+        qty: 1
+      });
+    }
+    saveCart();
+    showToast(`Added ${p.name} (${stitchType.includes("Stitched") ? "Stitched" : "Unstitched"}) to Bag ✨`);
+  }
+
+  function changeQty(key, delta) {
+    const item = cart.find(i => i.cartKey === key);
+    if (!item) return;
+    item.qty += delta;
+    if (item.qty <= 0) {
+      cart = cart.filter(i => i.cartKey !== key);
+    }
+    saveCart();
+  }
+
+  function removeCartItem(key) {
+    cart = cart.filter(i => i.cartKey !== key);
+    saveCart();
+  }
+
+  function saveCart() {
+    localStorage.setItem("zariPkCart", JSON.stringify(cart));
+    renderCart();
+  }
+
+  function calculateTotals() {
+    const sub = cart.reduce((acc, curr) => acc + (curr.price * curr.qty), 0);
+    // Free delivery on orders over Rs 5000, else Rs 250 across Pakistan
+    const del = (sub === 0 || sub >= 5000) ? 0 : 250;
+    return { sub, del, total: sub + del };
+  }
+
+  // RENDER CART
+  function renderCart() {
+    const container = document.getElementById("cartList");
+    const count = cart.reduce((sum, item) => sum + item.qty, 0);
+    document.getElementById("cartBadge").textContent = count;
+    document.getElementById("cartCountLabel").textContent = `${count} ${count === 1 ? 'Ensemble' : 'Ensembles'}`;
+
+    if (cart.length === 0) {
+      container.innerHTML = `
+        <div style="text-align:center; padding:40px 0; color:#958C80;">
+          <div style="font-size:2.4rem; margin-bottom:8px;">🛍</div>
+          <p>Your shopping bag is empty.</p>
+          <a href="#products" style="color:var(--maroon); font-size:0.85rem; font-weight:600;">Browse Pakistani Collections →</a>
+        </div>
+      `;
+    } else {
+      container.innerHTML = cart.map(item => `
+        <div class="cart-item">
+          <img src="${item.img}" class="cart-thumb" alt="${item.name}">
+          <div>
+            <div class="item-title">${item.name}</div>
+            <div class="item-meta">⚙ ${item.stitching} | ${item.size}</div>
+            <div class="item-price">${fmt(item.price)} each</div>
+            <div class="qty-controls">
+              <button type="button" onclick="changeQty('${item.cartKey}', -1)">−</button>
+              <span style="font-size:0.85rem; font-weight:600; padding:0 6px;">${item.qty}</span>
+              <button type="button" onclick="changeQty('${item.cartKey}', 1)">+</button>
+            </div>
+          </div>
+          <button type="button" class="del-btn" onclick="removeCartItem('${item.cartKey}')" title="Remove Item">✕</button>
+        </div>
+      `).join("");
+    }
+
+    const { sub, del, total } = calculateTotals();
+    document.getElementById("subtotalVal").textContent = fmt(sub);
+    document.getElementById("deliveryVal").textContent = del === 0 ? "FREE (Pakistan)" : fmt(del);
+    document.getElementById("grandTotalVal").textContent = fmt(total);
+  }
+
+  // PAYMENT TOGGLE
+  document.querySelectorAll('input[name="paymentMethod"]').forEach(radio => {
+    radio.addEventListener("change", function() {
+      document.querySelectorAll(".pay-card").forEach(c => c.classList.remove("active"));
+      this.closest(".pay-card").classList.add("active");
+
+      const infoBox = document.getElementById("paymentInstructions");
+      const trxField = document.getElementById("transactionId");
+      
+      infoBox.innerHTML = payData[this.value] || "";
+      infoBox.style.display = "block";
+
+      const isOnline = this.value !== "Cash on Delivery (COD)";
+      trxField.style.display = isOnline ? "block" : "none";
+      trxField.required = isOnline;
+    });
+  });
+
+  // SUBMIT ORDER TO WHATSAPP
+  function handlePlaceOrder(e) {
+    e.preventDefault();
+    if (cart.length === 0) {
+      showToast("Please add items to your cart first!");
+      return;
+    }
+
+    const name = document.getElementById("custName").value.trim();
+    const phone = document.getElementById("custPhone").value.trim();
+    const city = document.getElementById("custCity").value;
+    const landmark = document.getElementById("custPostal").value.trim();
+    const address = document.getElementById("custAddress").value.trim();
+    const payMode = document.querySelector('input[name="paymentMethod"]:checked').value;
+    const trxId = document.getElementById("transactionId").value.trim();
+
+    const { sub, del, total } = calculateTotals();
+
+    const orderItemsSummary = cart.map((item, idx) => 
+      `${idx + 1}. *${item.name}*\n   • Specification: ${item.stitching}\n   • Size: ${item.size}\n   • Qty: ${item.qty} × ${fmt(item.price)} = ${fmt(item.price * item.qty)}`
+    ).join("\n\n");
+
+    const message = 
+`🇵🇰 *NEW ORDER — ZARI COUTURE PAKISTAN*
+────────────────────────
+*CUSTOMER DETAILS:*
+• *Name:* ${name}
+• *Mobile / WhatsApp:* ${phone}
+• *Destination City:* ${city}
+• *Complete Delivery Address:* ${address} ${landmark ? '(' + landmark + ')' : ''}
+
+*ORDER SUMMARY:*
+${orderItemsSummary}
+
+────────────────────────
+• *Subtotal:* ${fmt(sub)}
+• *Nationwide Shipping:* ${del === 0 ? "FREE" : fmt(del)}
+• *Payable Amount:* ${fmt(total)}
+• *Payment Mode:* ${payMode}${trxId ? '\n• *Transaction ID / Ref:* ' + trxId : ''}
+────────────────────────
+*Order Date:* ${new Date().toLocaleDateString('en-PK', { day:'numeric', month:'short', year:'numeric', hour:'2-digit', minute:'2-digit' })}
+_Please confirm my order and share the TCS / Trax tracking number._`;
+
+    // Open WhatsApp
+    const waUrl = `https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(message)}`;
+    window.open(waUrl, "_blank");
+
+    // Reset and Notify
+    cart = [];
+    saveCart();
+    e.target.reset();
+    document.getElementById("paymentInstructions").style.display = "none";
+    document.getElementById("transactionId").style.display = "none";
+    showToast("JazakAllah! Your order details have been forwarded to WhatsApp 💛");
+  }
+
+  // INQUIRY FORM
+  function handleInquiry(e) {
+    e.preventDefault();
+    const name = document.getElementById("inqName").value;
+    const phone = document.getElementById("inqPhone").value;
+    const msg = document.getElementById("inqMsg").value;
+
+    const waText = `As-salamu alaykum Zari Couture Atelier,\nMy name is *${name}* (${phone}).\n\n*Consultation / Inquiry:* ${msg}`;
+    window.open(`https://wa.me/${WHATSAPP_NUM}?text=${encodeURIComponent(waText)}`, "_blank");
+    e.target.reset();
+    showToast("Redirecting to bridal concierge...");
+  }
+
+  // TOAST ALERT
+  function showToast(text) {
+    const toast = document.getElementById("toast");
+    toast.textContent = text;
+    toast.classList.add("show");
+    setTimeout(() => {
+      toast.classList.remove("show");
+    }, 2800);
+  }
+
+  // INITIALIZE
+  renderProducts(products);
+  renderCart();
+</script>
+</body>
+</html>
